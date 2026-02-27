@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+:root {
+    --lead: #212121;
+    --gold-finger: #F2BD12;
+    --hint-yellow: #FCF1CC;
+    --eye-ball: #FFFDF7;
+    --white: #FFF;
+
+}
+body{
+    background: var(--eye-ball) ;
+
+}
+    /* BASIC STYLE */
+
+    a{
+        font-style: 1.1rem;
+        text-decoration: none;
+        color: var(--lead);
+    }
+
+    .flex {
+        display: flex;
+        align-items: center;
+    }
+    li{
+        list-style: none;
+    }
+
+    .between{
+        justify-content: space-between;
+    }
+
+    .gap-3{
+        gap: 3rem;
+    }
+
+        .wrapper{
+            max-width: 1400px ;
+            margin: auto;
+            padding-inline: 1.5rem;
+        }
+
+
+    /* HEADER STYLE */
+
+    .navbar{
+        min-height: 14vh;
+
+    }
+
+    .logo{
+        font-size: 2rem;
+        font-weight: bold;
+        color: var(--gold-finger);
+    }
+
+    .btn{
+        display: inline-block;
+        padding: .9rem 2rem;
+        background: var(--gold-finger);
+        border-radius: 1rem;
+        font-size: 1.1rem;
+        color: var(--white);
+        
+    }
+
+
+
+
+    /* SECTION STYLE */
+
+
+
+
+
+    /* FOOTER STYLE */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* MEDIA QURIES */
